@@ -1,0 +1,3 @@
+### Consultar venta por ID
+GET http://localhost:8080/api/ventas/1
+Authorization: Basic dXNlcjp2aWRlb2p1ZWdvczEyMw==
