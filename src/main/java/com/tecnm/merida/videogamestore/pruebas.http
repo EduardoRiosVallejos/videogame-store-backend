@@ -1,2 +1,7 @@
 ### 3. CONSULTAR CLIENTES SIN JWT
-GET http://localhost:8080/api/clientes
+GET http://localhost:8080/api/auth-controller/login
+
+{
+  "correo": "eduado.riosvallejos@gmail.com",
+  "password": "Canuflax89."
+}
